@@ -101,6 +101,7 @@ section{scroll-margin-top:150px}.section{padding:65px 0;border-top:1px solid var
 .timeline .role{font-size:15px;font-weight:400}@media(min-width:761px){.section-nav{display:block;padding:0 0 0 16px}#portfolio .section-content .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .expertise-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:26px auto 0}.detail-head{padding:62px 0 44px}.detail-head h1{font-size:clamp(32px,4.4vw,48px);max-width:920px}.detail-head p{max-width:800px}.detail-section{padding:36px 0;border-top:1px solid var(--line)}.detail-section h2{margin-bottom:20px}.detail-section .card h3{margin-top:0}.detail-footer{margin:26px 0}.detail-section .grid{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){.detail-head{padding:42px 0 28px}.detail-section .grid{grid-template-columns:1fr}}
+.contact-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-top:24px}.contact-actions button{font:inherit;font-weight:700;background:var(--card);cursor:pointer}.contact-actions button:focus-visible{outline:3px solid #d89b39;outline-offset:4px}.connect .email-status{margin:8px auto 0;font-size:14px;color:var(--teal);font-weight:600}.connect .email-status:empty{margin:0}#contact-email{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -145,8 +146,40 @@ section{scroll-margin-top:150px}.section{padding:65px 0;border-top:1px solid var
 <article><time>Dec 2010 – Oct 2013</time><h4>RS Software</h4><p class="role">Senior Technical Writer · Kolkata, India</p><p>Developed payment-card and payment-gateway documentation and developer-facing content.</p></article>
 <article><time>Jan 2008 – Dec 2010</time><h4>Indus Net Technologies</h4><p class="role">Technical Writer · Kolkata, India</p><p>Developed technical documentation and instructional-learning content, including end-user and developer documentation and online help.</p></article></div>
 <div id="education"></div><div class="card" style="margin-top:20px"><h3>Education</h3><ul><li>Project Management — Indian Institute of Technology (IIT) Delhi</li><li>Post Graduate Diploma in Mass Communication — Bhavan's Rajendra Prasad Institute of Communication &amp; Management</li><li>M.A. in English Literature — Rabindra Bharati University, Kolkata</li><li>B.A. in English Language &amp; Literature — University of Calcutta</li></ul></div><div class="card" id="certifications" style="margin-top:20px"><h3>Certifications and professional development</h3><ul><li>Excellerate Agentic AI (participant) — Microsoft, 2026</li><li>Human-Centered UX Writing in the AI Era — Human Factors International, 2025</li><li>PRINCE2 Practitioner — AXELOS, 2020</li><li>ITIL 4 Foundation — AXELOS, 2020</li></ul></div><div class="card" id="technology" style="margin-top:20px"><h3>Technology and digital enablement</h3><p><strong>AI and intelligent knowledge:</strong> Generative AI, Agentic AI, RAG, AI content strategy and intelligent knowledge delivery.</p><p><strong>Structured authoring and content platforms:</strong> DITA, Oxygen XML, Adobe AEM, Confluence, SharePoint, Whatfix, GitHub and Documentum CMS.</p><p><strong>Learning enablement:</strong> Articulate Storyline 360, Camtasia, Snagit, Synthesia and learning experience design.</p><p><strong>Delivery and collaboration:</strong> Jira, Azure DevOps, SAFe Agile, DDLC, project management and process improvement.</p></div><p><a class="button primary" href="/resume-website.pdf" download="Nilay_Agambagis_Resume.pdf">Download Resume (PDF)</a> <a class="button" href="/resume-website.pdf" target="_blank" rel="noopener">View Resume (PDF)</a></p></div></div></div></section>
-<section id="contact" class="section"><div class="wrap"><div class="connect"><span class="eyebrow">Contact</span><h2>Let&rsquo;s connect</h2><p>Get in touch about technical writing leadership, information development, enterprise knowledge management, documentation strategy and AI-enabled knowledge delivery.</p><a class="button primary" href="mailto:agambagis.nilay@gmail.com">Email Nilay</a><p><a href="mailto:agambagis.nilay@gmail.com">agambagis.nilay@gmail.com</a> &bull; <a href="tel:+919830505317">+91 9830505317</a> &bull; <a href="https://www.linkedin.com/in/nilay-agambagis/" target="_blank" rel="noopener">LinkedIn</a> &bull; Bengaluru, Pune, Hyderabad, Kolkata, India</p></div></div></section>
+<section id="contact" class="section">
+<div class="wrap"><div class="connect"><span class="eyebrow">Contact</span><h2>Let&rsquo;s connect</h2>
+<p>I welcome <strong>consulting, part-time and freelance opportunities</strong>, as well as leadership roles, with startups, enterprises and professionals worldwide.</p>
+<p>Whether you are a founder building your documentation function, a business looking to scale its knowledge operations, or a professional seeking expert guidance, I can help with technical writing, information development, documentation strategy, enterprise knowledge management and AI-enabled knowledge delivery.</p>
+<div class="contact-actions"><a class="button primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=agambagis.nilay%40gmail.com&amp;su=Consulting%20or%20professional%20opportunity" target="_blank" rel="noopener noreferrer">Email Nilay (Gmail)</a><a class="button" href="mailto:agambagis.nilay@gmail.com?subject=Consulting%20or%20professional%20opportunity">Open email app</a><button class="button" type="button" id="copy-email">Copy email address</button></div>
+<p class="label">Open Gmail in a new tab, use your preferred email app, or copy my email address.</p>
+<p id="email-status" class="email-status" role="status" aria-live="polite"></p>
+<p><a id="contact-email" href="mailto:agambagis.nilay@gmail.com?subject=Consulting%20or%20professional%20opportunity">agambagis.nilay@gmail.com</a> &bull; <a href="tel:+919830505317">+91 9830505317</a> &bull; <a href="https://www.linkedin.com/in/nilay-agambagis/" target="_blank" rel="noopener">LinkedIn</a> &bull; Bengaluru, Pune, Hyderabad, Kolkata, India</p></div></div></section>
 </main>
 <footer><div class="wrap">Nilay Agambagis &bull; Technical Writing &amp; Knowledge Management</div></footer>
+<script>
+(function () {
+  var button = document.getElementById('copy-email');
+  var emailLink = document.getElementById('contact-email');
+  var status = document.getElementById('email-status');
+  if (!button || !emailLink || !status) return;
+  button.addEventListener('click', async function () {
+    var address = emailLink.textContent.trim();
+    try {
+      if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(address);
+      status.textContent = 'Email address copied.';
+    } catch (error) {
+      var selection = window.getSelection();
+      if (selection && document.createRange) {
+        var range = document.createRange();
+        range.selectNodeContents(emailLink);
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      status.textContent = 'Copy the email address shown below.';
+    }
+  });
+}());
+</script>
 </body>
 </html>
